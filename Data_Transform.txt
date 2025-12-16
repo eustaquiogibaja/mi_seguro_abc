@@ -1,0 +1,5 @@
+Archivo de Transformación de datos
+
+1. Aplicar regla de ordenamiento 
+2. Aplicar filtro por campos nullos (DNI)
+3. Reemplazar tercer nombre por ABC
