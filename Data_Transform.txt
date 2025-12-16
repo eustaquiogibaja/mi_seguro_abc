@@ -1,6 +1,6 @@
 Archivo de Transformación de datos
 
 1. Aplicar regla de ordenamiento 
-2. Aplicar filtro por campos nullos (nombre , fecha de nacimiento)
-3. Reemplazar tercer nombre por ABC.
+2. Aplicar filtro por campos nullos (fecha de nacimiento)
+3. Reemplazar segundo y tercer nombre por ABC.
 4. Eliminar datos duplicados (igual el DNI)
